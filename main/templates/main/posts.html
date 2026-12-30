@@ -1,0 +1,11 @@
+{% extends "main/layout.html" %}
+{% block content %}
+<h3>Posts:</h3>
+    <ul>
+        {% for entry in entries %}
+            <li><a href="{% url 'post_detail' entry %}">{{ entry }}</a></li>
+        {% empty %}
+            <li>No posts available.</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

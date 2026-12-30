@@ -1,0 +1,28 @@
+body {
+    background: #bfd8c2 !important;
+    min-height: 100vh;
+    font-family: "IBM Plex Sans", sans-serif !important;
+}
+nav {
+    background: white;
+    padding: 10px;
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end;
+}
+nav a {
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 20px;
+}
+nav a:not(#logo):hover {
+    background: #f0f0f0;
+}
+#logo {
+    position: absolute !important;
+    left: 10px;
+    top: 10px;
+    font-weight: lighter;
+    
+}
