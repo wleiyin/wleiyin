@@ -1,6 +1,3 @@
-from multiprocessing import util
-from turtle import title
-from urllib import request
 from django.shortcuts import render
 import markdown
 from pathlib import Path
