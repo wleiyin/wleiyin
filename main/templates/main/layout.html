@@ -13,13 +13,16 @@
 </head>
 <body>
     <nav>
-        <a id="logo"> William is Cool </a>
+        <a id="logo"> William is cool </a>
         <a href="{% url 'index' %}">Home</a>
         <a href="{% url 'posts' %}">Posts</a>
         <a href="{% url 'projects' %}">Projects</a>
     </nav>
     {% block content %}
     {% endblock %}
+    <footer>
+        <p>©2026 WLeiyin, Made with Django</p>
+    </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
