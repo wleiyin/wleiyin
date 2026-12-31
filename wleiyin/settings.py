@@ -24,7 +24,13 @@ SECRET_KEY = os.environ.get("SECRET_KEY", "development-key")
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = False
 
-ALLOWED_HOSTS = ["wleiyin.onrender.com", "localhost", "127.0.0.1"]
+ALLOWED_HOSTS = [
+    "wleiyin.onrender.com",
+    "wleiyin.com",
+    "www.wleiyin.com",
+    "localhost",
+    "127.0.0.1",
+]
 
 
 # Application definition
